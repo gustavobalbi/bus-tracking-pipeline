@@ -1,3 +1,7 @@
 .env
 __pycache__/
-.venv/ 
+.venv/
+logs/
+config/airflow.cfg
+bus_tracking/target/
+bus_tracking/dbt_packages/
